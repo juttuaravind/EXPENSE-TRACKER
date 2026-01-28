@@ -1,0 +1,11 @@
+body {
+    background-color:blue;
+}
+
+.card {
+    border-radius: 10px;
+}
+
+h2 {
+    font-weight: bold;
+}
